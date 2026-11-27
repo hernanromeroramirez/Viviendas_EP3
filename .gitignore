@@ -1,0 +1,12 @@
+
+# Archivos compilados de Maven
+target/
+
+# Configuración personal de IntelliJ
+.idea/
+*.iml
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
